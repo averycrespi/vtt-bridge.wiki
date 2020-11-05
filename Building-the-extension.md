@@ -1,3 +1,5 @@
+This page describes how to build the VTT Bridge extension.
+
 > Requirements: [Git](https://git-scm.com/), [Yarn](https://yarnpkg.com/)
 
 ```sh
