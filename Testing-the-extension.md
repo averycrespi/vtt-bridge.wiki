@@ -1,6 +1,6 @@
 This page describes how to test the VTT Bridge extension on your local machine.
 
-> Prerequisites: [Building the extension](Building-the-extension)
+> Prerequisites: [Building the extension](Building the extension)
 
 > Requirements: [Python](https://www.python.org/) 3.6 (or newer), [geckodriver](https://firefox-source-docs.mozilla.org/testing/geckodriver/), [chromedriver](https://chromedriver.chromium.org/)
 
@@ -23,4 +23,4 @@ yarn chromium:test
 yarn test
 ```
 
-See [tests/README.md](tests/README.md) for more information about automation tests.
+See [tests/README.md](https://github.com/averycrespi/vtt-bridge/blob/master/tests/README.md) for more information about automation tests.
