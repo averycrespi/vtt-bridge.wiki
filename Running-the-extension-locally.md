@@ -1,4 +1,4 @@
-This page describes how to run the extension on your local machine.
+This page describes how to run the VTT Bridge extension on your local machine.
 
 Running the extension locally is useful for manual testing.
 
