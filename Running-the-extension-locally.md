@@ -1,3 +1,7 @@
+This page describes how to run the extension on your local machine.
+
+Running the extension locally is useful for manual testing.
+
 > Prerequisites: [Building the extension](Building-the-extension)
 
 > Requirements: [Firefox](https://www.mozilla.org/en-CA/firefox/), [Chromium](https://www.chromium.org/)
