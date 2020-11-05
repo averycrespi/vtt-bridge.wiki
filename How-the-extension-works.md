@@ -1,3 +1,5 @@
+This page explains how the VTT Bridge extension works.
+
 ![VTT Bridge diagram](https://github.com/averycrespi/vtt-bridge/blob/master/assets/diagram.png)
 
 The extension runs 2 [content scripts](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Anatomy_of_a_WebExtension#Content_scripts) and 1 [background script](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Anatomy_of_a_WebExtension#Background_scripts), which perform the following tasks:
