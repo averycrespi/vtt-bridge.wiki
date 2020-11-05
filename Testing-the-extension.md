@@ -1,4 +1,4 @@
-This page describes how to test the VTT Bridge extension on your local machine.
+This page explains how to test the VTT Bridge extension on your local machine.
 
 > Prerequisites: [Building the extension](Building-the-extension)
 
