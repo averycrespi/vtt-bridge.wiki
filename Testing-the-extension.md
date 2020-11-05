@@ -1,6 +1,6 @@
 This page describes how to test the VTT Bridge extension on your local machine.
 
-> Prerequisites: [Building the extension](Building the extension)
+> Prerequisites: [Building the extension](Building-the-extension)
 
 > Requirements: [Python](https://www.python.org/) 3.6 (or newer), [geckodriver](https://firefox-source-docs.mozilla.org/testing/geckodriver/), [chromedriver](https://chromedriver.chromium.org/)
 
