@@ -1,3 +1,5 @@
+This page answers some frequently asked questions.
+
 - [Help, the buttons on Dungeon Master's Vault aren't working!](#help-the-buttons-on-dungeon-masters-vault-arent-working)
 - [Help, VTT Bridge doesn't work with incognito mode/private browsing!](#help-vtt-bridge-doesnt-work-with-incognito-modeprivate-browsing)
 - [Why does VTT Bridge need to "Access your data for www.dungeonmastersvault.com and app.roll20.net"?](#why-does-vtt-bridge-need-to-access-your-data-for-wwwdungeonmastersvaultcom-and-approll20net)
