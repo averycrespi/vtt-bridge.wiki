@@ -37,6 +37,9 @@ content_scripts": [
 After editing `manifest.json`, you must rebuild the extension with your changes.
 
 ```sh
+# Install dependencies
+yarn install
+
 # Build the extension package
 yarn build
 
