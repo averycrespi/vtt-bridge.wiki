@@ -47,5 +47,5 @@ ls web-ext-artifacts
 
 Next, you will need to manually install the packaged extension file:
 
-- Firefox: Follow the "For advanced users" section of the [Mozilla documentation](https://support.mozilla.org/en-US/kb/find-and-install-add-ons-add-features-to-firefox#w_how-do-i-find-and-install-add-ons).
+- Firefox: [Sign the extension file](https://extensionworkshop.com/documentation/develop/web-ext-command-reference/#web-ext-sign), then follow the "For advanced users" section of the [Mozilla documentation](https://support.mozilla.org/en-US/kb/find-and-install-add-ons-add-features-to-firefox#w_how-do-i-find-and-install-add-ons).
 - Chrome/Chromium: Visit [chrome://extensions](chrome://extensions), enable "Developer mode", then drag-and-drop the `.zip` file.
