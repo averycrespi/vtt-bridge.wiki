@@ -10,6 +10,7 @@ This page answers some frequently asked questions.
 - [How does VTT Bridge work?](#how-does-vtt-bridge-work)
 - [I found a bug! What should I do?](#i-found-a-bug-what-should-i-do)
 - [I have an idea for a feature! What should I do?](#i-have-an-idea-for-a-feature-what-should-i-do)
+- [What is the release schedule for VTT Bridge?](#what-is-the-release-schedule-for-vtt-bridge)
 
 ## Help, the buttons on Dungeon Master's Vault aren't working!
 
@@ -44,7 +45,7 @@ This page answers some frequently asked questions.
 
 ## How does VTT Bridge work?
 
-- See [this wiki page](https://github.com/averycrespi/vtt-bridge/wiki/How-the-extension-works) for a detailed explanation how VTT Bridge works.
+- See [this wiki page](https://github.com/averycrespi/vtt-bridge/wiki/How-the-extension-works) for a detailed explanation of how VTT Bridge works.
 
 ## I found a bug! What should I do?
 
@@ -53,3 +54,8 @@ This page answers some frequently asked questions.
 ## I have an idea for a feature! What should I do?
 
 - [Open an issue](https://github.com/averycrespi/vtt-bridge/issues/new/choose), select "Feature request", then complete the issue template.
+
+## What is the release schedule for VTT Bridge?
+
+- VTT Bridge mainly follows the development timeline of [Dungeon Master's Vault](https://github.com/orcpub/orcpub).
+- Most VTT Bridge releases focus on maintaining compatibility, adding new features, or fixing critical bugs.
